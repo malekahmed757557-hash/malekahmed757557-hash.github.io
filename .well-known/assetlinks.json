@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.malek.nova",
+        "sha256_cert_fingerprints": ["E3:E6:DE:4C:15:A7:CC:63:37:0D:A3:E5:4C:92:71:7C:5C:11:45:E9:ED:9F:DB:B8:D6:36:A8:A0:3C:C4:73:AD"]
+      }
+    }]
